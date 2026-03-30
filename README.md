@@ -19,13 +19,7 @@ For each symbol, the Fortran code can summarize:
 - first and last date or datetime
 - first and last price
 - return from first to last price
-- minimum consecutive return
-- maximum consecutive return
-- standard deviation of consecutive returns
-
-## Repository name
-
-`Fortran-Stock-Quotes`
+- minimum, maximum, and standard deviation of returns
 
 ## Files
 
